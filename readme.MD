@@ -18,3 +18,5 @@ Tags (Optional)
 public_ip - Public IP of created Instance
 
 private_ip - Private IP of created Instance
+
+instance_id - Instance ID of created Instance
